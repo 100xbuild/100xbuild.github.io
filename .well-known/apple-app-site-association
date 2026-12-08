@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["ZU446H3373.app.blink.Blink.Bluesky"],
+        "components": [{ "/": "/open/bluesky/" }]
+      },
+      {
+        "appIDs": ["ZU446H3373.app.blink.Blink.Mastodon"],
+        "components": [{ "/": "/open/mastodon/" }]
+      }
+    ]
+  }
+}
